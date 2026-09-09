@@ -1,16 +1,84 @@
-## Hi there 👋
+# 👋 Olá! Eu sou a Milena
 
-<!--
-**milenasantostds-gif/milenasantostds-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Estudante de tecnologia e programação.
 
-Here are some ideas to get you started:
+Atualmente estou aprendendo e desenvolvendo projetos utilizando diferentes tecnologias, buscando melhorar meus conhecimentos e criar novas soluções.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+##  Sobre mim
+
+* 🎓 Estudante de tecnologia
+* 💻 Aprendendo programação e desenvolvimento web
+* 🌱 Sempre buscando novos conhecimentos
+* 🚀 Criando projetos para desenvolver minhas habilidades
+* 🌙 Integrante da equipe **Moon Tech**
+
+---
+
+##  Tecnologias que estou aprendendo
+
+<div align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50" alt="HTML5"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50" alt="CSS3"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" alt="JavaScript"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="50" alt="C#"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" alt="MySQL"/>
+
+</div>
+
+---
+
+## 📚 Projetos
+
+###  Moon Study
+
+Um calendário de estudos desenvolvido para ajudar estudantes a organizarem suas matérias, horários e atividades.
+
+**Tecnologias:**
+
+* HTML
+* CSS
+* JavaScript
+
+---
+
+### Luz Automática com Arduino e Sensor LDR
+
+Projeto de automação utilizando Arduino, sensor LDR e LED para detectar a luminosidade do ambiente.
+
+**Tecnologias:**
+
+* Arduino
+* C/C++
+* Eletrônica
+
+---
+
+##  Atualmente aprendendo
+
+```text
+HTML
+CSS
+JavaScript
+C#
+SQL
+Arduino
+```
+
+---
+
+## 📫 Contato
+
+📱 **Telefone:** (61) 99835-1678
+
+---
+
+<div align="center">
+
+### 🌙 "A tecnologia transforma ideias em possibilidades."
+
+⭐ Obrigada por visitar meu perfil!
+
+</div>
