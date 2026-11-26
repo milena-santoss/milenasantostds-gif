@@ -1,22 +1,22 @@
-# 👋 Olá! Eu sou a Milena
+# 💜 Hello! I'm Milena 🪻
 
- Estudante de tecnologia e programação.
+Estudante de tecnologia e programação.
 
-Atualmente estou aprendendo e desenvolvendo projetos utilizando diferentes tecnologias, buscando melhorar meus conhecimentos e criar novas soluções.
-
----
-
-##  Sobre mim
-
-* 🎓 Estudante de tecnologia
-* 💻 Aprendendo programação e desenvolvimento web
-* 🌱 Sempre buscando novos conhecimentos
-* 🚀 Criando projetos para desenvolver minhas habilidades
-* 🌙 Integrante da equipe **Moon Tech**
+Atualmente estou aprendendo e desenvolvendo projetos utilizando diferentes tecnologias, buscando aprimorar meus conhecimentos e transformar ideias em projetos.
 
 ---
 
-##  Tecnologias que estou aprendendo
+## 💜 Sobre mim
+
+- 🪻 Estudante de tecnologia
+- 💻 Explorando o mundo da programação
+- 🦋 Em constante aprendizado
+- 💜 Transformando ideias em projetos
+- 🌙 Integrante da equipe **Moon Tech**
+
+---
+
+## 💜 Tecnologias que estou aprendendo
 
 <div align="center">
 
@@ -30,33 +30,29 @@ Atualmente estou aprendendo e desenvolvendo projetos utilizando diferentes tecno
 
 ---
 
-## 📚 Projetos
+## 💜 Meus projetos
 
-###  Moon Study
+### 🪻 Moon Study
 
 Um calendário de estudos desenvolvido para ajudar estudantes a organizarem suas matérias, horários e atividades.
 
 **Tecnologias:**
+- HTML
+- CSS
+- JavaScript
 
-* HTML
-* CSS
-* JavaScript
-
----
-
-### Luz Automática com Arduino e Sensor LDR
+### 💜 Luz Automática com Arduino e Sensor LDR
 
 Projeto de automação utilizando Arduino, sensor LDR e LED para detectar a luminosidade do ambiente.
 
 **Tecnologias:**
-
-* Arduino
-* C/C++
-* Eletrônica
+- Arduino
+- C/C++
+- Eletrônica
 
 ---
 
-##  Atualmente aprendendo
+## 🌸 Atualmente aprendendo
 
 ```text
 HTML
@@ -69,7 +65,7 @@ Arduino
 
 ---
 
-## 📫 Contato
+## 💜 Contato
 
 📱 **Telefone:** (61) 99835-1678
 
@@ -77,8 +73,10 @@ Arduino
 
 <div align="center">
 
-### 🌙 "A tecnologia transforma ideias em possibilidades."
+### 💜 "A tecnologia transforma ideias em possibilidades."
 
-⭐ Obrigada por visitar meu perfil!
+🪻 Obrigada por visitar meu perfil!
+
+🌸 Feito com dedicação e criatividade 🌸
 
 </div>
